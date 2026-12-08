@@ -1,0 +1,33 @@
+<!DOCTYPE>
+          <html>
+               <head><title></title></head>
+                <body>
+                      <h1>What is enviornment?</h1>
+                       <p>The enviornment includes both living and non-living things.Humans,animals,plants and microorganisms are living components,while aaaair,water,soil,and sunlight are non-living componrnts</p><hr/>
+<h1>why is the Invoirnment Important?</h1>
+<p>The enviornment provides us with the resources required for survival.Plants produces oxygen and helps us to maintain the balance ofgases in the atmosphere.<br><br> water is also essential for the humans ,animal,plants,agriculture,and industries.<br><br>Without a healthy environment,life one the Earth would became difficult</p><hr/>
+<h1>Air Polution</h1>
+<p>Air polution occurs when harfull substances enter the atmosphere.Smokes fron vehicles,factories,and other activities can contribute to air plotion.<br><br>carbondioxide is repesented by CO<sub>2</sub><br><br>carbon monoxide repersented by CO<br><br>Air polution can effect human health,animals,plants,and the climate.</p><hr/>
+                      <h1>Water polution</h1>
+                      <p>Water polutin occurs when haemfull substances enters rivers,lakes,oceans,or groundwater.<br><br>water is repersented by the chemical formula H<sub>2</sub>o.<br><br> Pastic waste ,seawage,and chemicals can pollute water bodies.<br><br>Clean water ie essential for drinking,agriculture,sanitation,and many other human activities.<p><hr/>
+                    <h1>Plastic pollution</h1>
+                    <p>Plastic is widely used because it is lightweight,durable,aand inexpensive.However,improperdisposal oof plastic can cause serious environmental problems.<br><br>Many plastic products are designed for <b>single use</b> and may remain in the environment for a very long time.<br><br>We can reduce pastic pollution by using bags,bottels,cointainers,abd other products.<p><hr/>
+                    <h1>Global warming</h1>
+                    <p>Global warming refers to the long-term increase on Earth's average surface temperature.<br><br> Gases such as CO<sub>2</sub> and methane contribute to the greenhouse effect.<br><br>Reducing green house gas emissions in an important part of adderessing climate change.</p><hr/>
+                    <h1>Importance of trees</h1>                    
+                    <p>Tress are important because they provides habitats for animals,help prevent soil errosion,abd absorbcarbon dioxide.<br><br>During photosynthesis,plants use carbon dioxide and water in yhe presence of sunlight to produce food and release oxygen.<br><br>6CO<sub>2</sub>+6H<sub>2</sub>O &#8594C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>+6O<sub>2</sub></p><hr/>
+                     <h1>Renewable energy</h1>  
+                     <p>Renewable energy comes from sources that are naturally replenished,such as sunlight,wind,and following water.</p> 
+                     <h3>Solar energy</h3>
+                     <p>solar panels convert sunlight into electrrrricity.Solar energy is aclean energy during operations.</p>
+                     <h3>Wind energy</h3>
+                     <p>Wind turbines use the movement of air to generate electricity</p><hr/>
+                     <h1>What can we do?</h1>
+                     <p>We can help protect the enviornment by reducing waste,saving water,saving electricity,planting trees and using resourses responnsibly.<br><br>We sould follow the princple of <mark>Reduce,reuse,and Recycle</mark>.<br><br>Small actions performed by many people can make a meaningfull difference.</p><hr/>
+              <h1>Use full enviornment measurements</h1>
+               <p>Temperature can be mceleasured in degree celsius,written as<sup>o</sup>C<br><br>Area can br measured in square meters:m<sup>2</sup><br><br>Volume can be measured in cubic meters:m<sup>3</sup><br><br>Water can be measured in liters(L)</p><hr/>
+                 <h1>My environment pledge</h1>
+                  <p>I will try to protect the environment by saving water,avoiding unnecessary plastic,keeping my surroundings clean,and using electricty responsibly.<br><br>I will encourage my friends and family to take care of nature and krrp our surroundig clean.<hr/.</p>
+                 <h1>Conclusion</h1>
+                  <p>The environment supports all forms of life.Protecting it is not only the responibility of government and organisations but also of every individual.<br>,<br><u><b>Protect nature today For aBetter Future</b></u> </p><hr/>the web page is only created by usins only html. </body>
+          </html>
